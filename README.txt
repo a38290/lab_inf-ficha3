@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI
+Guia de comandos – Lab_Inf LESI v3
 
 Elementos do grupo:
 - Mário João Pinto Machado
