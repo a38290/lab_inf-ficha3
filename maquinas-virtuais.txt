@@ -1,0 +1,5 @@
+cat /etc/os-release — mostra o nome e a versão do sistema operativo.
+
+lsblk — lista os discos e as partições da máquina.
+
+free — mostra a memória RAM usada e a disponível (e a swap).
