@@ -1,0 +1,10 @@
+Guia de comandos Git - Colaborador 1
+
+1. git branch
+Mostra os ramos existentes no repositório.
+
+2. git switch nome-do-ramo
+Permite mudar para outro ramo.
+
+3. git log
+Mostra o histórico de commits do repositório.
